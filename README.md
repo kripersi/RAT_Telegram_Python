@@ -1,6 +1,6 @@
 # Telegram RAT Bot
 
-![Preview](https://github.com/kripersi/RAT_Telegram_Python/blob/main/screenshoots/main.png)
+![Preview](https://github.com/kripersi/RAT_Telegram_Python/blob/main/screenshoots/main.jpeg)
 
 This bot allows remote control of a computer via Telegram. It supports commands for gathering information, executing scripts, controlling input, downloading files, and much more.
 
@@ -15,13 +15,13 @@ Download and install Python from the [official website](https://www.python.org/d
 ## 2. Download the script
 Method 1:
 ```bash
-git clone https://github.com/kripersi/RAT-tg-python.git
-cd RAT-tg-python
+git clone https://github.com/kripersi/RAT_Telegram_Python.git
+cd RAT_Telegram_Python
 ```
 Method 2:
 ```bash
-curl -O https://github.com/kripersi/RAT-tg-python/archive/refs/heads/main.zip
-cd RAT-tg-python
+curl -O https://github.com/kripersi/RAT_Telegram_Python/archive/refs/heads/main.zip
+cd RAT_Telegram_Python
 ```
 
 ## 3. Install dependencies
@@ -30,6 +30,7 @@ pip install -r requirements.txt
 ```
 
 ## 4. Configure the bot
+Open config.py and specify your details:
 ```bash
    token = 'YOUR_BOT_TOKEN'
    known_ids = ['YOUR_CHAT_ID']
@@ -174,3 +175,9 @@ https://github.com/kripersi
 
 
 
+![Preview](https://github.com/kripersi/RAT_Telegram_Python/blob/main/screenshoots/img.png)
+![Preview](https://github.com/kripersi/RAT_Telegram_Python/blob/main/screenshoots/img_1.png)
+![Preview](https://github.com/kripersi/RAT_Telegram_Python/blob/main/screenshoots/img_2.png)
+![Preview](https://github.com/kripersi/RAT_Telegram_Python/blob/main/screenshoots/img_3.png)
+![Preview](https://github.com/kripersi/RAT_Telegram_Python/blob/main/screenshoots/img_4.png)
+![Preview](https://github.com/kripersi/RAT_Telegram_Python/blob/main/screenshoots/img_5.png)
