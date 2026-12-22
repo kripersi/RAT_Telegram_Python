@@ -1,0 +1,10 @@
+requests
+pynput
+opencv-python
+cryptography
+pyautogui
+Pillow
+keyboard
+aiogram
+pyinstaller
+pyaudio
